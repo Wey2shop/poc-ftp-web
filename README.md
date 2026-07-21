@@ -1,4 +1,4 @@
-# POC-FTP Web
+# AFTP — Audio Frequency Transfer Protocol
 
 If it can carry a voice, it can carry your file.
 
